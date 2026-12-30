@@ -1,0 +1,76 @@
+* { box-sizing: border-box; }
+body {
+  width: 460px; margin: 0; padding: 12px;
+  font: 14px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  color: #1f2328; background: #fff;
+}
+[hidden] { display: none !important; }
+.bar { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 12px; color: #57606a; }
+.bar select {
+  font-size: 12px; padding: 4px 24px 4px 8px; border: 1px solid #d0d7de; border-radius: 6px;
+  background: #fff url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="%2357606a" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>') no-repeat right 8px center;
+  color: inherit; appearance: none; -webkit-appearance: none; cursor: pointer;
+}
+.bar select:hover { border-color: #8c959f; }
+.apikey-bar { display: flex; gap: 6px; margin-bottom: 8px; }
+.apikey-bar input {
+  flex: 1; font: inherit; font-size: 12px; padding: 6px 8px; border: 1px solid #d0d7de; border-radius: 6px;
+  background: #fff; color: inherit;
+}
+.apikey-bar button {
+  border: 1px solid #d0d7de; background: #f6f8fa; color: #1f2328; border-radius: 6px; padding: 0 10px; cursor: pointer; font-size: 12px;
+}
+.apikey-bar button:hover { background: #eaeef2; }
+.foot .apikey-link { margin-left: auto; color: #4f7cff; cursor: pointer; background: none; border: none; font-size: 11px; padding: 0; }
+.foot .apikey-link:hover { text-decoration: underline; }
+textarea {
+  width: 100%; height: 160px; resize: vertical; padding: 8px; font: inherit;
+  border: 1px solid #d0d7de; border-radius: 8px; background: #fff; color: inherit;
+}
+textarea:focus, select:focus { outline: 2px solid #4f7cff; outline-offset: 0; }
+.status { margin-top: 8px; color: #6e7781; }
+.status.error { color: #cf222e; }
+.result { margin-top: 10px; font-size: 15px; white-space: pre-wrap; word-break: break-word; }
+.dict { margin-top: 10px; padding-top: 8px; border-top: 1px solid #d0d7de; font-size: 13px; }
+.dict .row { margin-bottom: 4px; }
+.dict .pos { font-weight: 600; color: #4f7cff; margin-right: 6px; }
+.block-title { font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: .02em; color: #8c959f; margin-bottom: 6px; }
+.word-pron { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; color: #6e7781; }
+.word-ipa { font-size: 13px; }
+.meaning-row { margin-bottom: 8px; }
+.meaning-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.meaning-pos { font-weight: 600; color: #4f7cff; text-transform: capitalize; font-size: 12px; }
+.meaning-ipa { color: #6e7781; font-size: 12px; }
+.meaning-example { color: #6e7781; font-size: 12px; margin: 2px 0 0 0; }
+.speak-btn { border: none; background: transparent; color: #6e7781; cursor: pointer; padding: 2px; display: inline-flex; vertical-align: middle; }
+.speak-btn svg { width: 14px; height: 14px; }
+.speak-btn:hover { color: #4f7cff; }
+.foot { display: flex; align-items: center; gap: 10px; margin-top: 12px; font-size: 11px; color: #8c959f; }
+.foot button { border: 1px solid #d0d7de; background: #f6f8fa; color: #1f2328; border-radius: 6px; padding: 3px 10px; cursor: pointer; font-size: 12px; transition: background-color .12s ease, border-color .12s ease; }
+.foot button:hover:not(:disabled) { background: #eaeef2; border-color: #8c959f; }
+.foot button:active:not(:disabled) { background: #d8dee4; }
+.foot button:disabled { cursor: not-allowed; opacity: .5; }
+@media (prefers-color-scheme: dark) {
+  body { background: #1c1f26; color: #e6e8eb; }
+  .bar { color: #a0a7b4; }
+  textarea { background: #252932; border-color: #3a3f4b; }
+  .apikey-bar input { background: #252932; border-color: #3a3f4b; }
+  .apikey-bar button { background: #252932; border-color: #3a3f4b; color: #e6e8eb; }
+  .apikey-bar button:hover { background: #2e333e; }
+  .status { color: #8b93a1; }
+  .dict { border-color: #3a3f4b; }
+  .dict .pos { color: #7f9dff; }
+  .block-title { color: #6b7280; }
+  .word-pron, .meaning-ipa, .meaning-example, .speak-btn { color: #8b93a1; }
+  .meaning-pos { color: #7f9dff; }
+  .speak-btn:hover { color: #7f9dff; }
+  .foot button { background: #252932; border-color: #3a3f4b; color: #e6e8eb; }
+  .foot button:hover:not(:disabled) { background: #2e333e; border-color: #4a5063; }
+  .foot button:active:not(:disabled) { background: #383f4d; }
+  .bar select {
+    background-color: #252932; border-color: #3a3f4b;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6"><path d="M1 1l4 4 4-4" fill="none" stroke="%238b93a1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>');
+    background-repeat: no-repeat; background-position: right 8px center;
+  }
+  .bar select:hover { border-color: #5a6170; }
+}

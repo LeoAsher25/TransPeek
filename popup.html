@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <title>TransPeek</title>
+  <link rel="icon" href="icons/icon16.png">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="bar">
+    <span id="src" class="src">Tự nhận diện</span>
+    <span>→</span>
+    <select id="target"></select>
+  </div>
+  <div id="apiKeyBar" class="apikey-bar" hidden>
+    <input id="apiKey" type="password" placeholder="Dán Groq API key (gsk_...) — console.groq.com">
+    <button id="saveApiKey" type="button">Lưu</button>
+  </div>
+  <textarea id="input" placeholder="Nhập hoặc dán văn bản cần dịch… (Ctrl/Cmd+Enter để dịch ngay)" autofocus></textarea>
+  <div id="status" class="status" hidden></div>
+  <div id="result" class="result"></div>
+  <div id="dict" class="dict" hidden></div>
+  <div class="foot">
+    <button id="copy" type="button">Copy</button>
+    <span class="hint">Mẹo: bôi đen chữ trên trang rồi nhấn Shift 2 lần</span>
+    <button id="toggleApiKey" type="button" class="apikey-link">API key</button>
+  </div>
+  <script src="langs.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
